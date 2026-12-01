@@ -264,3 +264,24 @@ body.home{display:flex;flex-direction:column;height:100svh;overflow:hidden}
   .screen-actions{margin-top:2.6svh}
 }
 .nav-actions .btn{white-space:nowrap}
+
+
+/* continuous background motion (home page). Always on, on purpose:
+   overrides the reduced-motion rules above for the background shapes only. */
+.screen-wave path,.screen-wave circle{transform-box:fill-box;transform-origin:center;will-change:transform}
+.screen-wave path:nth-of-type(1){animation:dvDriftA 8s ease-in-out infinite alternate!important}
+.screen-wave path:nth-of-type(2){animation:dvDriftB 6s ease-in-out infinite alternate!important}
+.screen-wave path:nth-of-type(3){animation:dvDriftA 9s ease-in-out infinite alternate-reverse!important}
+.screen-wave circle:nth-of-type(1){animation:dvFloat 9s ease-in-out infinite alternate!important}
+.screen-wave circle:nth-of-type(2){animation:dvFloat 11s ease-in-out infinite alternate-reverse!important}
+.screen-wave circle:nth-of-type(3){animation:dvPulse 2.4s ease-in-out infinite!important}
+.screen-wave circle:nth-of-type(4){animation:dvPulse 2.4s ease-in-out 1.2s infinite!important}
+@keyframes dvDriftA{0%{transform:translate(-16%,10%) rotate(-6deg)}100%{transform:translate(16%,-11%) rotate(6deg)}}
+@keyframes dvDriftB{0%{transform:translate(11%,-8%) scale(.96)}100%{transform:translate(-11%,10%) scale(1.14)}}
+@keyframes dvFloat{0%{transform:translate(-105px,70px) scale(.86)}100%{transform:translate(115px,-85px) scale(1.16)}}
+@keyframes dvPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(3.6);opacity:.25}}
+.screen-wave path:nth-of-type(1){opacity:.17}
+.screen-wave path:nth-of-type(2){opacity:.15}
+.screen-wave path:nth-of-type(3){opacity:.75}
+.screen-wave circle:nth-of-type(1){opacity:.55}
+.screen-wave circle:nth-of-type(2){opacity:.4}
