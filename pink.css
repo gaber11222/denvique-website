@@ -269,14 +269,14 @@ body.home{display:flex;flex-direction:column;height:100svh;overflow:hidden}
 /* continuous background motion (home page). Always on, on purpose:
    overrides the reduced-motion rules above for the background shapes only. */
 .screen-wave path,.screen-wave circle{transform-box:fill-box;transform-origin:center;will-change:transform}
-.screen-wave path:nth-of-type(1){animation:dvDriftA 14s ease-in-out infinite alternate!important}
-.screen-wave path:nth-of-type(2){animation:dvDriftB 11s ease-in-out infinite alternate!important}
-.screen-wave path:nth-of-type(3){animation:dvDriftA 16s ease-in-out infinite alternate-reverse!important}
-.screen-wave circle:nth-of-type(1){animation:dvFloat 15s ease-in-out infinite alternate!important}
-.screen-wave circle:nth-of-type(2){animation:dvFloat 19s ease-in-out infinite alternate-reverse!important}
-.screen-wave circle:nth-of-type(3){animation:dvPulse 3.2s ease-in-out infinite!important}
-.screen-wave circle:nth-of-type(4){animation:dvPulse 3.2s ease-in-out 1.6s infinite!important}
-@keyframes dvDriftA{0%{transform:translate(-5%,3%) rotate(-2deg)}100%{transform:translate(5%,-4%) rotate(2deg)}}
-@keyframes dvDriftB{0%{transform:translate(4%,-3%) scale(1)}100%{transform:translate(-4%,4%) scale(1.06)}}
-@keyframes dvFloat{0%{transform:translate(-30px,20px) scale(.95)}100%{transform:translate(34px,-26px) scale(1.06)}}
-@keyframes dvPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(2.8);opacity:.35}}
+.screen-wave path:nth-of-type(1){animation:dvDriftA 8s ease-in-out infinite alternate!important}
+.screen-wave path:nth-of-type(2){animation:dvDriftB 6s ease-in-out infinite alternate!important}
+.screen-wave path:nth-of-type(3){animation:dvDriftA 9s ease-in-out infinite alternate-reverse!important}
+.screen-wave circle:nth-of-type(1){animation:dvFloat 9s ease-in-out infinite alternate!important}
+.screen-wave circle:nth-of-type(2){animation:dvFloat 11s ease-in-out infinite alternate-reverse!important}
+.screen-wave circle:nth-of-type(3){animation:dvPulse 2.4s ease-in-out infinite!important}
+.screen-wave circle:nth-of-type(4){animation:dvPulse 2.4s ease-in-out 1.2s infinite!important}
+@keyframes dvDriftA{0%{transform:translate(-14%,9%) rotate(-5deg)}100%{transform:translate(14%,-10%) rotate(5deg)}}
+@keyframes dvDriftB{0%{transform:translate(11%,-8%) scale(.96)}100%{transform:translate(-11%,10%) scale(1.14)}}
+@keyframes dvFloat{0%{transform:translate(-90px,60px) scale(.88)}100%{transform:translate(100px,-75px) scale(1.14)}}
+@keyframes dvPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(3.6);opacity:.25}}
